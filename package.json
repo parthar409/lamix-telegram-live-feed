@@ -1,0 +1,13 @@
+{
+  "name": "lamix-telegram-live-feed",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "libphonenumber-js": "^1.13.10"
+  }
+}
